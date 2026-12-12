@@ -1,0 +1,17 @@
+comparison,pitches,PR AUC gain,CI low,CI high
+Location added to stuff,all,0.245,0.2405,0.2505
+Location added to stuff,fastball,0.1516,0.1436,0.1611
+Location added to stuff,breaking,0.3307,0.3228,0.3379
+Location added to stuff,offspeed,0.248,0.2364,0.2604
+Stuff added to location,all,0.0121,0.0106,0.0134
+Stuff added to location,fastball,0.0233,0.0197,0.0267
+Stuff added to location,breaking,0.006,0.0048,0.0075
+Stuff added to location,offspeed,0.0084,0.0049,0.0122
+Batter added,all,0.0105,0.0095,0.0115
+Batter added,fastball,0.0202,0.0176,0.0227
+Batter added,breaking,0.0051,0.0042,0.006
+Batter added,offspeed,0.0098,0.0075,0.0123
+XGBoost vs logistic,all,0.1553,0.1515,0.16
+XGBoost vs logistic,fastball,0.2202,0.2139,0.2271
+XGBoost vs logistic,breaking,0.1444,0.1379,0.151
+XGBoost vs logistic,offspeed,0.1101,0.1018,0.1185

@@ -1,0 +1,19 @@
+family,model,ROC AUC,PR AUC,Log loss,Brier
+fastball,baseline,0.5524,0.1887,0.4548,0.1412
+fastball,logistic,0.5322,0.2008,0.466,0.144
+fastball,stuff,0.6186,0.2492,0.4458,0.1384
+fastball,location,0.714,0.3775,0.4126,0.1274
+fastball,stuff_location,0.739,0.4008,0.4027,0.1246
+fastball,full,0.7505,0.421,0.3963,0.1225
+breaking,baseline,0.5103,0.3147,0.6192,0.2139
+breaking,logistic,0.7291,0.5918,0.5549,0.1857
+breaking,stuff,0.6001,0.4004,0.606,0.2082
+breaking,location,0.811,0.7251,0.4606,0.1475
+breaking,stuff_location,0.816,0.7311,0.4559,0.146
+breaking,full,0.8205,0.7362,0.4518,0.1445
+offspeed,baseline,0.5171,0.3116,0.613,0.2111
+offspeed,logistic,0.6942,0.5126,0.569,0.1924
+offspeed,stuff,0.575,0.3649,0.6067,0.2083
+offspeed,location,0.7448,0.6045,0.5227,0.1725
+offspeed,stuff_location,0.7539,0.6129,0.5173,0.1706
+offspeed,full,0.7616,0.6226,0.5122,0.1686
