@@ -12,8 +12,7 @@ Everything is in one Google Colab notebook: `swing_and_miss_project.ipynb`.
 - Trains on 2023-2024 and tests on 2025, with results overall and by pitch family (fastball, breaking, offspeed)
 - Evaluation: ROC AUC, PR AUC, log loss, Brier score, calibration, pitcher bootstrap intervals, permutation importance
 
-**How to run:** open the notebook in Google Colab and run the cells from top to bottom. Data, result tables
-(`results/`), and figures (`figures/`) are saved to the project folder in Google Drive.
+**How to run:** Open the notebook in Google Colab and run the cells from top to bottom. When you run it, the data, result tables, and figures are saved to a project folder in your Google Drive. The result tables (.csv) and figures (.png) from my run are also included in this repository.
 
 **Data:** MLB Advanced Media, Baseball Savant Statcast, https://baseballsavant.mlb.com/csv-docs ;
 pybaseball, https://github.com/jldbc/pybaseball
